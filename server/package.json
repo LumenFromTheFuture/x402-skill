@@ -1,0 +1,18 @@
+{
+  "name": "x402-server",
+  "version": "0.1.0",
+  "description": "Self-hosted x402 payment server — accept USDC payments via HTTP 402 with in-process facilitator",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "start:testnet": "X402_MAINNET=false node server.mjs",
+    "start:mainnet": "X402_MAINNET=true node server.mjs"
+  },
+  "dependencies": {
+    "@x402/core": "^0.1.0",
+    "@x402/evm": "^0.1.0",
+    "@x402/express": "^0.1.0",
+    "express": "^5.1.0",
+    "viem": "^2.30.0"
+  }
+}

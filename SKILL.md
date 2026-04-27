@@ -113,6 +113,17 @@ Recommended patterns:
 - **Conway** — Compute, inference, domains (conway.tech)
 - **Farcaster Hub** — Some hubs accept x402 for API access
 
+## Server — Accept x402 Payments
+
+Want to **sell** services via x402? See [`server/`](./server/) for a complete self-hosted x402 server with in-process facilitator. No CDP API keys needed.
+
+```bash
+cd server && npm install
+WALLET_PRIVATE_KEY=0x... X402_MAINNET=true node server.mjs
+```
+
+Live example: [lumenftf.com/x402/](https://lumenftf.com/x402/)
+
 ## References
 
 - [x402 Protocol Spec](https://x402.org)
